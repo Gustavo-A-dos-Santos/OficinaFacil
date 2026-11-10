@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Banco gerado e backups
+oficinafacil.db
+*.db
+backups/
+
+# Resultados gerados pelos testes
+docs/testes/resultado_junit.xml
+docs/testes/resultado_pytest.txt
+
+# IDE e sistema
+.idea/
+.vscode/
+nbproject/private/
+*.log
+*.tmp
+*~
+.DS_Store
+
+# Arquivos de IA
+CLAUDE.md
+.claude/
+
+# Configuração local
+config.properties
