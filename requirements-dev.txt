@@ -1,0 +1,4 @@
+# Só no computador de desenvolvimento: ferramentas dos testes automatizados (python -m pytest).
+-r requirements.txt
+pytest==9.2.0
+pytest-qt==4.5.0
