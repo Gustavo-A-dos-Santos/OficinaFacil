@@ -120,7 +120,3 @@ com SQL parametrizado e devolvem objetos do modelo.
 
 Detalhes em [`docs/LICENCAS.md`](docs/LICENCAS.md). Os textos das licenças da fonte e dos ícones
 acompanham os arquivos em `oficinafacil/apresentacao/recursos/`.
-
----
-
-Este repositório foi recriado em 08/12/2026 após a perda do repositório original, com o conhecimento do professor. As datas dos commits correspondem aos períodos em que cada módulo foi desenvolvido, entre 10/11/2026 e 29/11/2026.
